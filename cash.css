@@ -1,0 +1,120 @@
+@import url("https://justehcupcake.github.io/PS5_Display_Pics/PS5_White.css");
+
+/* ===== PS5 "CASH" DUALSENSE — custom CSS OBS =====
+   URL OBS inchangée : ...&editcss=...PS5_White.css
+   Vraie texture billets : remplace --cash par url("https://lien-direct.png") */
+
+.controller.ds4 {
+    --cash: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cdefs%3E%3Cg id='b'%3E%3Crect x='-80' y='-34' width='160' height='68' rx='2' fill='%23f4f5f1' stroke='%2355624f' stroke-width='1.6'/%3E%3Crect x='-74' y='-28' width='148' height='56' fill='none' stroke='%238d9888' stroke-width='1'/%3E%3Cpath d='M-72 -21H72M-72 -17H72M-72 17H72M-72 21H72' stroke='%23c5cbc0' stroke-width='.7'/%3E%3Cellipse rx='21' ry='25' fill='%23e3e6df' stroke='%2355624f' stroke-width='1.3'/%3E%3Ccircle cy='-7' r='8.5' fill='%238b9387'/%3E%3Cpath d='M-15 21Q-14 3 0 3Q14 3 15 21Z' fill='%238b9387'/%3E%3Ccircle cx='-50' r='10' fill='none' stroke='%233f8a4a' stroke-width='1.6'/%3E%3Ccircle cx='50' r='10' fill='none' stroke='%2355624f' stroke-width='1.3'/%3E%3Ctext x='-68' y='-15' font-family='Georgia,serif' font-size='12' font-weight='700' fill='%233c4539'%3E100%3C/text%3E%3Ctext x='45' y='27' font-family='Georgia,serif' font-size='12' font-weight='700' fill='%232f6e3a'%3E100%3C/text%3E%3Ctext y='31' text-anchor='middle' font-family='Georgia,serif' font-size='5.5' fill='%233c4539' letter-spacing='1'%3EONE HUNDRED%3C/text%3E%3C/g%3E%3C/defs%3E%3Crect width='260' height='260' fill='%23e9ebe6'/%3E%3Cuse href='%23b' transform='translate%28-190 -220%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%28-190 40%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%28-190 300%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%2870 -220%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%2870 40%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%2870 300%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%28330 -220%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%28330 40%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%28330 300%29 rotate%28-18%29'/%3E%3Cuse href='%23b' transform='translate%28-60 -190%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28-60 70%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28-60 330%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28200 -190%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28200 70%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28200 330%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28460 -190%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28460 70%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28460 330%29 rotate%2832%29'/%3E%3Cuse href='%23b' transform='translate%28-200 -120%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%28-200 140%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%28-200 400%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%2860 -120%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%2860 140%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%2860 400%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%28320 -120%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%28320 140%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%28320 400%29 rotate%2864%29'/%3E%3Cuse href='%23b' transform='translate%28-90 -100%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28-90 160%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28-90 420%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28170 -100%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28170 160%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28170 420%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28430 -100%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28430 160%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28430 420%29 rotate%28-8%29'/%3E%3Cuse href='%23b' transform='translate%28-150 -20%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28-150 240%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28-150 500%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28110 -20%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28110 240%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28110 500%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28370 -20%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28370 240%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28370 500%29 rotate%2822%29'/%3E%3Cuse href='%23b' transform='translate%28-20 -30%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28-20 230%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28-20 490%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28240 -30%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28240 230%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28240 490%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28500 -30%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28500 230%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28500 490%29 rotate%28-40%29'/%3E%3Cuse href='%23b' transform='translate%28-10 -270%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28-10 -10%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28-10 250%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28250 -270%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28250 -10%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28250 250%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28510 -270%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28510 -10%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28510 250%29 rotate%2815%29'/%3E%3Cuse href='%23b' transform='translate%28-140 -170%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28-140 90%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28-140 350%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28120 -170%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28120 90%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28120 350%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28380 -170%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28380 90%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28380 350%29 rotate%2880%29'/%3E%3Cuse href='%23b' transform='translate%28-245 -235%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%28-245 25%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%28-245 285%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%2815 -235%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%2815 25%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%2815 285%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%28275 -235%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%28275 25%29 rotate%2850%29'/%3E%3Cuse href='%23b' transform='translate%28275 285%29 rotate%2850%29'/%3E%3C/svg%3E");
+    --cash-size: 340px;   /* taille des billets : augmente pour les agrandir */
+    --gold: linear-gradient(135deg, #fff7cf 0%, #f7d44f 20%, #b98a10 42%, #ffe68f 60%, #c99a1c 78%, #6f4c02 100%);
+    --gold-lit: linear-gradient(135deg, #ffffff 0%, #fff4b0 25%, #ffd84a 50%, #fff1a0 70%, #ffc61a 100%);
+    --glow: drop-shadow(0 0 6px #ffd23f) drop-shadow(0 0 14px rgba(255,190,30,.85));
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,.5));
+}
+.ds4 > div { z-index: 2; }
+
+/* 1. Châssis noir -> blanc (inversion qui garde les reliefs) */
+.controller.ds4::before {
+    content: "";
+    position: absolute; left: 0; top: 0;
+    width: 1200px; height: 698px;
+    background: url(https://justehcupcake.github.io/PS5_Display_Pics/White_SkinNo_Buttons.png) no-repeat 0 0 / 1200px 698px;
+    filter: grayscale(1) invert(1) brightness(.97);
+    mix-blend-mode: lighten;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* 2. Billets sur la coque blanche d'origine uniquement */
+.controller.ds4::after {
+    content: "";
+    position: absolute; left: 0; top: 0; z-index: 0;
+    width: 1200px; height: 698px;
+    background: var(--cash);
+    background-size: var(--cash-size);
+    mask: url(https://justehcupcake.github.io/PS5_Display_Pics/White_SkinNo_Buttons.png) no-repeat 0 0 / 1200px 698px luminance;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+}
+
+/* 3. Pavé tactile recouvert de billets (rien à masquer) + logo PS noir */
+.ds4 .touchpad.pressed {
+    background: radial-gradient(ellipse at 50% 40%, rgba(255,215,70,.75), rgba(255,190,30,.35) 55%, transparent 75%) !important;
+    clip-path: polygon(3% 0, 97% 0, 96% 62%, 92% 77%, 8% 77%, 4% 62%);
+    filter: var(--glow);
+}
+.ds4 .meta { background: url(https://justehcupcake.github.io/PS5_Display_Pics/Home.png) no-repeat center; filter: brightness(0); }
+.ds4 .meta.pressed { filter: sepia(1) saturate(6) hue-rotate(-12deg) brightness(1.2) var(--glow); }
+
+/* Create / Options */
+.ds4 .back.pressed, .ds4 .start.pressed { filter: sepia(1) saturate(6) hue-rotate(-12deg) brightness(1.3) var(--glow); }
+
+/* 4. Boutons : culots de douilles (laiton + amorce argentée) */
+.ds4 .button { background: none !important; border-radius: 50%; }
+.ds4 .button::after {
+    content: "";
+    position: absolute; inset: 3px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 40% 36%, rgba(255,255,255,.95) 0 5%, transparent 9%),
+        radial-gradient(circle at 50% 50%,
+            #eef0f2 0 13%, #a9adb3 20%, #6c7076 24%,
+            #8a6714 26% 28%, #f2d27a 30%, #d5a63a 40%,
+            #7d5a0e 42% 44%,
+            #fff0b5 47%, #e6b53e 60%, #b07e12 76%, #6e4c05 90%, #3d2a02 100%);
+    box-shadow: inset 0 2px 3px rgba(255,255,255,.55),
+                inset 0 -3px 5px rgba(0,0,0,.35),
+                0 3px 6px rgba(0,0,0,.55);
+    transition: transform .05s, filter .05s;
+}
+.ds4 .button.pressed::after {
+    transform: scale(.92);
+    filter: brightness(1.35) saturate(1.2);
+    box-shadow: inset 0 2px 4px rgba(255,255,255,.7),
+                0 0 10px 3px #ffd23f, 0 0 24px 8px rgba(255,185,20,.75);
+}
+
+/* 5. Croix : or chromé */
+.ds4 .face {
+    background: var(--gold) !important;
+    -webkit-mask-image: url(https://justehcupcake.github.io/PS5_Display_Pics/Dpad.png);
+            mask-image: url(https://justehcupcake.github.io/PS5_Display_Pics/Dpad.png);
+}
+.ds4 .dpad { filter: drop-shadow(0 2px 2px rgba(0,0,0,.55)); }
+.ds4 .face.up    { -webkit-mask-position: -37px 0; mask-position: -37px 0; }
+.ds4 .face.down  { -webkit-mask-position: 0 0;     mask-position: 0 0; }
+.ds4 .face.left  { -webkit-mask-position: 104px 0; mask-position: 104px 0; }
+.ds4 .face.right { -webkit-mask-position: 52px 0;  mask-position: 52px 0; }
+.ds4 .face.pressed {
+    background: var(--gold-lit) !important;
+}
+
+/* 6. L1/R1 + L2/R2 dorés en permanence, illuminés à l'appui */
+.ds4 .bumpers { filter: drop-shadow(0 2px 2px rgba(0,0,0,.45)); }
+.ds4 .bumper {
+    opacity: 1 !important;
+    background: var(--gold) !important;
+    -webkit-mask: url(https://justehcupcake.github.io/PS5_Display_Pics/Bumper.png) no-repeat 0 0;
+            mask: url(https://justehcupcake.github.io/PS5_Display_Pics/Bumper.png) no-repeat 0 0;
+}
+.ds4 .bumper.pressed { background: var(--gold-lit) !important; }
+
+.ds4 .triggers::before, .ds4 .triggers::after {
+    content: "";
+    position: absolute; top: 0;
+    width: 99px; height: 90px;
+    background: var(--gold);
+    -webkit-mask: url(https://justehcupcake.github.io/PS5_Display_Pics/Trigger_Pressed.png) 0 0;
+            mask: url(https://justehcupcake.github.io/PS5_Display_Pics/Trigger_Pressed.png) 0 0;
+}
+.ds4 .triggers::before { left: 0; }
+.ds4 .triggers::after  { right: 0; -webkit-mask-position: 99px 0; mask-position: 99px 0; }
+.ds4 .trigger {
+    position: relative; z-index: 1;
+    filter: sepia(1) saturate(6) hue-rotate(-12deg) brightness(1.35) var(--glow);
+}
+
+/* 7. Sticks gris (L3/R3 dorés à l'appui) */
+.ds4 .stick { filter: grayscale(1) invert(.62) contrast(1.35) drop-shadow(0 4px 5px rgba(0,0,0,.5)); }
+.ds4 .stick.pressed { filter: grayscale(1) invert(.62) contrast(1.35) brightness(1.45) sepia(1) saturate(2.6) hue-rotate(2deg) var(--glow); }
